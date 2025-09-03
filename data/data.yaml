@@ -1,0 +1,10 @@
+train: D:\PycharmProjects\fruit_level\fruit_level\fruit_level_datasets\images\train
+val: D:\PycharmProjects\fruit_level\fruit_level\fruit_level_datasets\images\val
+
+
+##/datasets/dataset/images/test
+# number of classes
+nc: 12
+
+# class names
+names: ["good_apple", "normal_apple", "rotten_apple", "good_banana", "normal_banana","rotten_banana", "good_orange", "normal_orange", "rotten_orange", "rotten_pear", "good_pear", "normal_pear"]
